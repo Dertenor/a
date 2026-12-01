@@ -1,11 +1,10 @@
 
 ---
 layout: default
-title: Inicio
+title: "Inicio"
 nav_order: 1
 ---
 
 # Mi portafolio
 
-Hola, bienvenido a mi portafolio, aqui está el contenido de las clases que tuvimos de pensamiento de ingeniería.
-
+Hola, bienvenido a mi portafolio. Aquí está el contenido de las clases que tuvimos de pensamiento de ingeniería.
