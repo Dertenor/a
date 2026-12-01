@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Semana 8: Inteligencia Artificial
+title: "Semana 8: Inteligencia Artificial"
 nav_order: 6
 ---
 

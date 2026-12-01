@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Semana 9: Diseño 3D
+title: "Semana 9: Diseño 3D"
 nav_order: 7
 ---
 

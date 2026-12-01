@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Semana 4: Solid Works Cubo
+title: "Semana 4: Solid Works Cubo"
 nav_order: 4
 ---
 

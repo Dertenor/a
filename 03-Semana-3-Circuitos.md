@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Semana 3: Circuitos Arduino
+title: "Semana 3: Circuitos Arduino"
 nav_order: 3
 ---
 
