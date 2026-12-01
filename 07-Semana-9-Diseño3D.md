@@ -24,7 +24,7 @@ En mi caso utilicé una Bambú X1-Carbon de hace aproximadamente un año que la 
 
 ![comparacion2](assets/img/diseño3d/fotorodamientoslateral.jpeg)
 
-- **3° Pieza**: Esta última pieza fue en mi opinión una decepción, ya que aunque le intenté dar todos los detalles posibles en el prompt a la IA aún así se quedó muy simple. En mi caso utilicé Chat GPT, y aquí esta el prompt y las fotos del resultado.
+- **3° Pieza**: Esta última pieza fue en mi opinión una decepción, ya que aunque le intenté dar todos los detalles posibles en el prompt a la IA aún así se quedó muy simple, considerando ejemplos que ví la verdad por eso considero que se quedo corto, pero tal vez lo limite demasiodo con el prompt. En mi caso utilicé Chat GPT, y aquí esta el prompt y las fotos del resultado.
 
 ```yml
 Diseña una figura 3D imprimible de un **robot inspirado en la Reina (The Queen) del videojuego ARC Raiders**. Quiero que conserve su apariencia de máquina de combate futurista, con un cuerpo central robusto, blindaje mecánico, múltiples patas articuladas de apariencia arácnida y detalles tecnológicos en su estructura.

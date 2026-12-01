@@ -8,7 +8,7 @@ nav_order: 6
 
 ## Objetivo 
 
-Aquí voy a detallar todo lo que hice para crear mi brazo robóticoy lo que aprendí en el rpoceso poruqe ciertamente fue un proyecto bastante demandante. Pero entre otras cosas ví diseño en SolidWorks, usar la cortadora láser, circuitos con arduino, programación de una arduino, hacer un circuito con mútiples elementos. 
+Aquí voy a detallar todo lo que hice para crear mi brazo robóticoy lo que aprendí en el rpoceso poruqe ciertamente fue un proyecto bastante demandante. Pero entre otras cosas ví diseño en SolidWorks, usar la cortadora láser, circuitos con arduino, programación de una arduino, hacer un circuito con mútiples elementos. En general nuestra garra funciona con tres servos potentes (mg995) para mover el brazo  y 3 servos débiles para apretar las pinzas de la garra (sg90), cada servo controlado por un potenciometro.
 
 ## Materiales
 
@@ -25,8 +25,8 @@ A continucación pondré todos los materiales que usé para contruir mi garra
 3.- 6 potenciometros.
 ![componente3brazo](assets/img/brazo/potenciometros.jpeg)
 
-4.- 3 servomotores mg95.
-![componente4brazo](assets/img/brazo/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA)
+4.- 3 servomotores mg995.
+![componente4brazo](assets/img/brazo/servosmg995.jpg)
 
 5.- 3 servomotores sg90.
 ![componente5brazo](assets/img/brazo/servossg90.jpeg)
@@ -106,14 +106,19 @@ void loop()
 
 ## Diseños en Solid Works
 
-1.- **Instalar**: T
+1.- **Caja**: Esta es la parte correspondiente a la caja o abse de nuestra pinza, la que tendrá en el interior la arduino, los cables, potenciometros, etc.
+
 ![baseppinzasolid](assets/img/brazo/basepinza.jpeg)
 
-2.- **Interfaz**: T
+2.- **Brazo**: En general estas son las piezas que forman la estructura del brazo, aunque en su mayoria las pegaremos. Dato curioso: solo dos de esas piezas corresponden a eso, el resto en realidad son prototipos de piezas o partes descartadas, aunque tambien esta la garra de la pinza, esa si es importante también.
+
 ![brazogarrasolid](assets/img/brazo/brazoypinzagarra.jpeg)
 
-3.- **Interfaz Código**: T
+3.- **Caja Pinza**: Aqui esta la estructura de una "caja" que tiene el espacio para poner los servos y unirse con la estructura del brazo.
+
 ![cajapinzasolid](assets/img/brazo/cajapinza.jpeg)
+
+Finalmente aqui estan algunas fotos del armado final de la garra.
 
 ![pinzafoto](assets/img/brazo/pinzafoto.jpeg)
 
