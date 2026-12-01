@@ -240,7 +240,7 @@ footer.site-footer { display: none !important; }
 .custom-footer{
   margin-top: 3rem;
   padding-top: 1rem;
-  /* border-top: 1px solid #e5e7eb;     /* separador sutil */
+ /* border-top: 1px solid #e5e7eb; */
   color: #6B7280;                     /* gris medio */
   font-size: 0.95rem;
   background: transparent;
@@ -269,36 +269,7 @@ footer.site-footer { display: none !important; }
   }
 }
 
-/* ===== NAVBAR FIX (Just the Docs) =====
-   - Neutraliza pseudo-elementos globales en el sidebar para evitar "∞"
-   - Redibuja un bullet limpio solo en el 2º nivel
-*/
-.side-bar a::before,
-.side-bar a::after,
-.site-nav .nav-list-link::before,
-.site-nav .nav-list-link::after {
-  content: none !important;
-}
 
-/* Espacio para el bullet en hijos (nivel 2) */
-.side-bar .nav-list .nav-list-item .nav-list .nav-list-link {
-  position: relative;
-  padding-left: 1.6rem;
-}
-
-/* Bullet para nivel 2 (Unicode) */
-.side-bar .nav-list .nav-list-item .nav-list .nav-list-link::before {
-  content: "\2022" !important;      /* bullet • */
-  position: absolute;
-  left: 0.9rem;
-  top: 50%;
-  transform: translateY(-50%);
-  opacity: .6;
-  font-size: .8rem;
-  color: currentColor;
-  font-variant-ligatures: none;
-}
-/* ===== END NAVBAR FIX ===== */
 
 /* Tamaño y espaciado del logo en el título del sitio */
 .site-logo,
