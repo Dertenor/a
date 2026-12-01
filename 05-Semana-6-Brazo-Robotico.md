@@ -4,7 +4,7 @@ title: "Semana 6: Brazo Robótico"
 nav_order: 6
 ---
 
-# Semana 4: Brazo Robótico
+## Semana 4: Brazo Robótico
 
 ## Objetivo 
 
