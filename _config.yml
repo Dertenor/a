@@ -11,8 +11,11 @@ plugins:
 # - Para GitHub Pages (Project Page), edita:
 #     url: "https://TU_USUARIO.github.io"
 #     baseurl: "/NOMBRE_DEL_REPO"
-url: "https://Dertenor.github.io/"
-baseurl: "a"
+#url: "https://Dertenor.github.io/"
+#baseurl: "a"
+
+url: "https://dertenor.github.io"
+baseurl: "/a"
 
 
 
