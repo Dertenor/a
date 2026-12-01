@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Semana 4: Brazo Robótico
-nav_order: 3
+nav_order: 5
 ---
 
 # Semana 4: Brazo Robótico

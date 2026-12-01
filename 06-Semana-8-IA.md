@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Semana 8: Inteligencia Artificial
-nav_order: 2
+nav_order: 6
 ---
 
 # Semana 8 Inteligencia Artificial
