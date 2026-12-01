@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Semana 4: Brazo Robótico"
-nav_order: 5
+title: "Semana 6: Brazo Robótico"
+nav_order: 6
 ---
 
 # Semana 4: Brazo Robótico
