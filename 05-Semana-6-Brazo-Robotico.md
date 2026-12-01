@@ -32,6 +32,77 @@ A continucación pondré todos los materiales que usé para contruir mi garra
 ![componente5brazo](assets/img/brazo/servossg90.jpeg)
 
 
+## Código
+
+```yml
+// C++ code
+// Incluímos la librería para poder controlar el servo
+#include <Servo.h>
+
+// Declaramos la variable para controlar el servo
+Servo servoMotor1; //El servomotor1 es el único mg995
+int valor1;		//variable que almacena la lectura analógica raw
+int pos1;        //Variable que almacena la posicion del servo
+
+Servo servoMotor2; //A partor de este servomotor y los siguientes (2-6) serán sc90
+int valor2;
+int pos2;
+
+Servo servoMotor3;
+int valor3;
+int pos3;
+
+Servo servoMotor4;
+int valor4;
+int pos4;
+
+Servo servoMotor5;
+int valor5;
+int pos5;
+
+Servo servoMotor6;
+int valor6;
+int pos6;
+
+void setup()
+{
+  // Iniciamos el servo para que empiece a trabajar con el pin 9
+  servoMotor1.attach(3);
+  servoMotor2.attach(5);
+  servoMotor3.attach(6);
+  servoMotor4.attach(9);
+  servoMotor5.attach(10);
+  servoMotor6.attach(11);
+}
+
+void loop()
+{
+  // leemos del pin A0 valor
+  valor1 = analogRead(A0);
+  //Convertimos el valor del potenciometro a una 
+  //que entienda el servo
+  valor2 = analogRead(A1);
+  valor3 = analogRead(A2);
+  valor4 = analogRead(A3);
+  valor5 = analogRead(A4);
+  valor6 = analogRead(A5);
+  pos1 = map(valor1, 0, 1023, 10, 170);
+  pos2 = map(valor2, 0, 1023, 10, 170);
+  pos3 = map(valor3, 0, 1023, 10, 170);
+  pos4 = map(valor4, 0, 1023, 0, 180);
+  pos5 = map(valor5, 0, 1023, 0, 180);
+  pos6 = map(valor6, 0, 1023, 0, 180);
+  //Mandamos la posicion al servo 
+  servoMotor1.write(pos1);
+  // Esperamos 1 segundo
+  servoMotor2.write(pos2);
+  servoMotor3.write(pos3);
+  servoMotor4.write(pos4);
+  servoMotor5.write(pos5);
+  servoMotor6.write(pos6);
+  delay(20);
+}
+```
 
 ## Diseños en Solid Works
 
