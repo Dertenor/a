@@ -16,23 +16,19 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - Perfiles de Aluminio de 20X20 que tuvimos que cortar con las medidas: 
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fotoperfiles](assets/img/CNC)
 
 - Esquinas para los perfiles de aluminio (10 pzs).
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fotoesquinas](assets/img/CNC)
 
-- Tornillos de.
+- Tornillos de y tuercas de.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
-
-- Tuercas.
-
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fototornilloytuerca](assets/img/CNC/)
 
 - Rodamiento Lineal Balero Sc8uu.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fotoaraña](assets/img/diseño3d/arañarobotica.j)
 
 - Chumaceras Kp08 (de piso) para husillo de 8mm.
 
