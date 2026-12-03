@@ -80,35 +80,36 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - La primera pieza que diseñamos fue una placa para unirla a los perfiles de 20X20, para que contenga la arduino, los drivers, la CNC Shield, cables y en general la parte electrónica.
 
-![baseelectronica](assets/img/diseño3d/arañarobotica.jpeg)
+![baseelectronica](assets/img/CNC/baseelectronica.jpeg)
 
 - La mesa donde va a dibujar nuestra CNC con las medidas para que entre el tornillo del husillo y las guías.
 
-![mesa](assets/img/diseño3d/arañarobotica.jpeg)
+![mesa](assets/img/CNC/mesadibujo.jpeg)
 
-- Una pieza para afianzar en motor al eje y (el que mueve la mesa) y se pueda poner los tornillos y las tuercas para unirlo a los perfiles de aluminio.
+- Una pieza para afianzar en motor al eje X (el que mueve la mesa) y se pueda poner los tornillos y las tuercas para unirlo a los perfiles de aluminio.
 
-![basemotorx](assets/img/diseño3d/arañarobotica.jpeg)
+![basemotorx](assets/img/CNC/basemotorabajo.jpeg)
 
 - Debido a complicaciones para comprar el material diseñamos una pieza no previamente pensada que es para poner una chumacera de pared en los perfiles de aluminio pero con los huecos para que pase el husillo y los tornillos y tuercas tanto para unir la chumacera con la pieza 3d, tanto como para unir la pieza 3d con los perfiles de aluminio.
 
-![basechumacerax](assets/img/diseño3d/arañarobotica.jpeg)
+![basechumacerax](assets/img/CNC/basechumacerabajo.jpeg)
 
-- Diseñamos otra pieza para unir al motor con los perfiles de aluminio (eso también incluye espacios para tornillos, tuercas y que se pueda deslizar por el perfil de aluminio).
+- Diseñamos otra pieza para unir al motor con los perfiles de aluminio (eso también incluye espacios para tornillos, tuercas y que se pueda deslizar por el perfil de aluminio), esto tanbién sirve para que al deslizarse por el perfil de aluminio sirva de guía para el movimiento del eje Y y no tengamos que poner los soportes, la varillas y una pieza que sirvan de guía lineal.
 
-![basemotory](assets/img/diseño3d/arañarobotica.jpeg)
+![basemotory](assets/img/CNC/basemotroarriba.jpeg)
 
-- Para acabar con las piezas para los motores también esta la pieza que hicimos para que el motor se moviera a lo largo del perfil y que sirviera para el eje Z, es decir, que se pueda mover la pieza del porta-lápiz.
+- Para acabar con las piezas para los motores también esta la pieza que hicimos para que el motor se moviera a lo largo del perfil y que sirviera para el eje Z, es decir, que se pueda mover la pieza del porta-lápiz, este motor tendrá el engrane para el sistema piñón-cremallera.
 
-![motorejez](assets/img/diseño3d/arañarobotica.jpeg)
+![motorejez](assets/img/CNC/estructuraejez.jpeg)
 
-- El engrane para el eje Z de tipo piñón-cremallera.
+- El engrane para el eje Z de tipo piñón-cremallera, que está unido al motor y que con ayuda de la cremallera del porta-láiz hará el eje Z.
 
-![engrane](assets/img/diseño3d/arañarobotica.jpeg)
+![engrane](assets/img/CNC/engrane.jpeg)
 
-- Otra pieza importante es el porta-lápiz que en la parte posterior cuenta con el sistema de cremallera para que pase el engrane.
+- Otra pieza importante es el porta-lápiz que en la parte posterior cuenta con el sistema de cremallera para que pase el engrane, y tmabién cuenta con el espacio para poner el lápiz.
 
-![portalapiz](assets/img/diseño3d/arañarobotica.jpeg)
+![portalapiz](assets/img/CNC/portalapizenfrente.jpeg)
+![portalapiz](assets/img/CNC/portalapizatras.jpeg)
 
 - Al ser doble sistema de husillo también necesitábamos diseñar una pieza para poner la chumacera de pared en el perfil de aluminio de arriba.
 
