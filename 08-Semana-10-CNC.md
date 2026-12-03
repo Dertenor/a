@@ -12,118 +12,109 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 ## Estructura
 
-**Materiales:**
+**Materiales Estructura:**
 
-- Perfiles de Aluminio de 20X20 que tuvimos que cortar con las medidas: 
+- Perfiles de Aluminio de 20X20 que tuvimos que cortar con las medidas de 40cm por 25cm (la imagen es de sobrante): 
 
-![fotoperfiles](assets/img/CNC)
+![perfilaluminio](assets/img/CNC/perfilaluminio.jpeg)
 
 - Esquinas para los perfiles de aluminio (10 pzs).
 
-![fotoesquinas](assets/img/CNC)
+![fotoesquinas](assets/img/CNC/esquina.jpeg)
 
 - Tornillos de y tuercas de.
 
-![fototornilloytuerca](assets/img/CNC/)
-
-- Rodamiento Lineal Balero Sc8uu.
-
-![fotoaraña](assets/img/diseño3d/arañarobotica.j)
+![fototornilloytuerca](assets/img/CNC/tornillostuercas.jpeg)
 
 - Chumaceras Kp08 (de piso) para husillo de 8mm.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fotochumacera](assets/img/CNC/chumacerapared.jpeg)
 
 - Varillas milimetreicas de 8mm.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![varillamilimetrica](assets/img/CNC/varillanilinetrica.jpeg)
 
 - Soportes Sk8uu para las guías lienales de 8mm.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![soporteguias](assets/img/CNC/soporteguialineal.jpeg)
 
 
 ## Electrónica
 
-**Materiales:**
+**Materiales Electrónica:**
 
-- Arduino UNO.
+- Arduino UNO (la placa azul de abajo).
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+- CNC Shield V3 (la placa roja).
 
-- CNC Shield V3.
+- Drivers A988 (los morados pequeños).
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
-
-- Drivers A988.
-
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
-
-- Fuente de poder de 12V y 5A.
-
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
-
+![electronica](assets/img/CNC/electronicacomponentes.jpeg)
 
 ## Ejes
 
-- **Eje Y**:Será por husillo.
-- **Eje X**:También será por husillo.
-- **Eje Z**:El úlyimo será con piñón-cremallera.
+- **Eje Y**:Será por husillo y moverá la mesa que está unida a sus guías lineales.
 
-**Materiales:**
+- **Eje X**:También será por husillo en la parte de arriba y movera la estrcutura del ejeZ (parte planca). Importante decir que la guía lineal será la pieza que diseñamos (luego detallo más de esa pieza).
+
+- **Eje Z**:El último será con piñón-cremallera ya que el motor tendrá un engrane que moverá el porta-lápiz que cuenta con su cremallera.
+
+![ejes](assets/img/CNC/fotogeneralcnc.jpeg)
+
+**Materiales Ejes:**
 
 - Motores a paso Nema 17.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![motores](assets/img/CNC/motorapasos.jpeg)
 
 - Tornillo y husillo de 8mm.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![husillo](assets/img/CNC/husillo.jpeg)
 
 - Cople flexible nema 8mm.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![cople](assets/img/CNC/cople.jpeg)
 
 
 ## Diseños 3D
 
 - La primera pieza que diseñamos fue una placa para unirla a los perfiles de 20X20, para que contenga la arduino, los drivers, la CNC Shield, cables y en general la parte electrónica.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![baseelectronica](assets/img/diseño3d/arañarobotica.jpeg)
 
 - La mesa donde va a dibujar nuestra CNC con las medidas para que entre el tornillo del husillo y las guías.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![mesa](assets/img/diseño3d/arañarobotica.jpeg)
 
 - Una pieza para afianzar en motor al eje y (el que mueve la mesa) y se pueda poner los tornillos y las tuercas para unirlo a los perfiles de aluminio.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![basemotorx](assets/img/diseño3d/arañarobotica.jpeg)
 
 - Debido a complicaciones para comprar el material diseñamos una pieza no previamente pensada que es para poner una chumacera de pared en los perfiles de aluminio pero con los huecos para que pase el husillo y los tornillos y tuercas tanto para unir la chumacera con la pieza 3d, tanto como para unir la pieza 3d con los perfiles de aluminio.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![basechumacerax](assets/img/diseño3d/arañarobotica.jpeg)
 
-- iseñamos otra pieza para unir al motor con los perfiles de aluminio (eso también incluye espacios para tornillos, tuercas y que se pueda deslizar por el perfil de aluminio).
+- Diseñamos otra pieza para unir al motor con los perfiles de aluminio (eso también incluye espacios para tornillos, tuercas y que se pueda deslizar por el perfil de aluminio).
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![basemotory](assets/img/diseño3d/arañarobotica.jpeg)
 
 - Para acabar con las piezas para los motores también esta la pieza que hicimos para que el motor se moviera a lo largo del perfil y que sirviera para el eje Z, es decir, que se pueda mover la pieza del porta-lápiz.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![motorejez](assets/img/diseño3d/arañarobotica.jpeg)
 
 - El engrane para el eje Z de tipo piñón-cremallera.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![engrane](assets/img/diseño3d/arañarobotica.jpeg)
 
 - Otra pieza importante es el porta-lápiz que en la parte posterior cuenta con el sistema de cremallera para que pase el engrane.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![portalapiz](assets/img/diseño3d/arañarobotica.jpeg)
 
 - Al ser doble sistema de husillo también necesitábamos diseñar una pieza para poner la chumacera de pared en el perfil de aluminio de arriba.
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![basechumaceraarriba](assets/img/CNC/basechumaceraarriba.jpeg)
 
 
 ## Galería
 
-![fotoaraña](assets/img/diseño3d/arañarobotica.jpeg)
+![fotogeneralcnc2](assets/img/CNC/fotogeneralcnc2.jpeg)
