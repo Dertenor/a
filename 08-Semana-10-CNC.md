@@ -80,9 +80,13 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - La primera pieza que diseñamos fue una placa para unirla a los perfiles de 20X20, para que contenga la arduino, los drivers, la CNC Shield, cables y en general la parte electrónica.
 
+![baseelectronica](assets/img/CNC/baseelectronica.png)
+
 ![baseelectronica](assets/img/CNC/baseelectronica.jpeg)
 
 - La mesa donde va a dibujar nuestra CNC con las medidas para que entre el tornillo del husillo y las guías.
+
+![mesadiseño](assets/img/CNC/mesadibujodiseño.png)
 
 ![mesa](assets/img/CNC/mesadibujo.jpeg)
 
@@ -100,6 +104,8 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - Para acabar con las piezas para los motores también esta la pieza que hicimos para que el motor se moviera a lo largo del perfil y que sirviera para el eje Z, es decir, que se pueda mover la pieza del porta-lápiz, este motor tendrá el engrane para el sistema piñón-cremallera.
 
+![diseñoejez](assets/img/CNC/estruicturaejezdiseño.png
+
 ![motorejez](assets/img/CNC/estructuraejez.jpeg)
 
 - El engrane para el eje Z de tipo piñón-cremallera, que está unido al motor y que con ayuda de la cremallera del porta-láiz hará el eje Z.
@@ -109,9 +115,12 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 - Otra pieza importante es el porta-lápiz que en la parte posterior cuenta con el sistema de cremallera para que pase el engrane, y tmabién cuenta con el espacio para poner el lápiz.
 
 ![portalapiz](assets/img/CNC/portalapizenfrente.jpeg)
+
 ![portalapiz](assets/img/CNC/portalapizatras.jpeg)
 
 - Al ser doble sistema de husillo también necesitábamos diseñar una pieza para poner la chumacera de pared en el perfil de aluminio de arriba.
+
+![diseñochumaceraarriba](assets/img/CNC/basemotorarribadiseño.png)
 
 ![basechumaceraarriba](assets/img/CNC/basechumaceraarriba.jpeg)
 
