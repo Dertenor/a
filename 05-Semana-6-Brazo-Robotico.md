@@ -128,3 +128,5 @@ Finalmente aqui estan algunas fotos del armado final de la garra.
 </iframe>
 
 [Video por si no abre el anterior](https://youtu.be/gAxGH8DShgo?si=CBIsFpLMVqqkGhew" title="Video CNC dibujando cuadrado)
+
+El video de la garra pasando la pelota a otra garra no lo tengo pero esta en la página de mi compañero: [**Aquí**](https://fernxndxro.github.io/portafolio-just-the-docs/semana-5/)
