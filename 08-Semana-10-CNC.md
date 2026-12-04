@@ -168,3 +168,4 @@ M30          (fin del programa)
 <iframe width="560" height="315" src="https://youtu.be/kUoAgNTmVlw?si=ShU-okqVOVsfwM17" title="Video CNC dibujando cuadrado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 </iframe>
 
+[Video por si no abre el anterior](https://youtu.be/kUoAgNTmVlw?si=ShU-okqVOVsfwM17" title="Video CNC dibujando cuadrado)
