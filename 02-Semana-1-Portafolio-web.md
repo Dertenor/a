@@ -56,3 +56,16 @@ baseurl: "/TU_REPO"
 - A continuación en el ícono del folder selecciona la opción de **/(root)**
 - Después a la derecha de esos dos apartados selecciona **save***
 - Por último vuelve al partado de tu barra supeior y selecciona el partado de <>Code nuevamente, busca el engrane de la pantalla a la derecha y rellena la casilla que dice **Use yoyurb GitHub Pages website** y dale al botón de color que dice **Save changes**. 
+
+## 7) Escribir en el Codespace
+
+En genral ha sido complicado y la vez no, en mi preparatoria me  enseñaron a programar una página web en html pero desde cero completamente, lo cual era muy dificil. Pero por otro lado ahora tengo que hacer cosas diferentes aquí, al menos los asentos y caracteres especiales ya no me toman tanto tiempo escribirlos. Aquí es imoprtante varias cosas:
+
+1.- El index.md es el archivo más importante ya que ahí es donde va empezar a leer todo el programa, de lo contreario la página no va a fucnionar. Importante que lo primero que lea sea el guión si hay un salto de línea directamente no va a funcionar.
+
+2.-Los archivos .md son mis "pestañas" para separar cada sesión de trabajo en clase, lo importante es la terminación en .md y escribir el código de la página. Aquí también va a estar la parte de poner el anv order (orden en que aparece en el manú), el nombre de la pestaña y otros detalles.
+
+3.- Los otros archivos también cumplen funciones primordiales, por ejemplo el _config.yml permite que este bien configurada la página. El _includes contiene librerias para facilitar programar la página sin necesidad de desarollar funciones básicas desde cero. El assets nos permite guardar imágenes, videos, archivos y los css.
+
+4.- Como escribir en la página, por ejemplo con [**la palabra**] la tendrás en negritas. El símbolo de # que es para poner títulos y subtítulos. El yml y las tras comillas simples pueden hacer un cuadro donde puedes poner texto. También esta la parte de imágenes con el signo de esclamacion, los corchetes y adentro como se llama la imagen, y luego paréntesis para poner la ruta en la que se encuentra la imagen. También está poner vidos por enlace, que seria corchetes y adentro va el mensaje que cinteine el link y luego un paréntesis para poner adentro la URL. Pero está el otro método con iframe. En n¿genral así se escribe la página web.
+

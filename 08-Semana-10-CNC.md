@@ -22,7 +22,7 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 ![fotoesquinas](assets/img/CNC/esquina.jpeg)
 
-- Tornillos de y tuercas de.
+- Tornillos de y tuercas de varias medidas.
 
 ![fototornilloytuerca](assets/img/CNC/tornillostuercas.jpeg)
 
@@ -80,7 +80,7 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - La primera pieza que diseñamos fue una placa para unirla a los perfiles de 20X20, para que contenga la arduino, los drivers, la CNC Shield, cables y en general la parte electrónica.
 
-![baseelectronica](assets/img/CNC/baseelectronica.png)
+![baseelectronicadiseño](assets/img/CNC/baseelectronica.png)
 
 ![baseelectronica](assets/img/CNC/baseelectronica.jpeg)
 
@@ -92,19 +92,25 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 - Una pieza para afianzar en motor al eje X (el que mueve la mesa) y se pueda poner los tornillos y las tuercas para unirlo a los perfiles de aluminio.
 
+
+
 ![basemotorx](assets/img/CNC/basemotorabajo.jpeg)
 
 - Debido a complicaciones para comprar el material diseñamos una pieza no previamente pensada que es para poner una chumacera de pared en los perfiles de aluminio pero con los huecos para que pase el husillo y los tornillos y tuercas tanto para unir la chumacera con la pieza 3d, tanto como para unir la pieza 3d con los perfiles de aluminio.
+
+![diseñobasuchumaceraabajo](assets/img/CNC/diseñobasechumaceraabajo.png)
 
 ![basechumacerax](assets/img/CNC/basechumacerabajo.jpeg)
 
 - Diseñamos otra pieza para unir al motor con los perfiles de aluminio (eso también incluye espacios para tornillos, tuercas y que se pueda deslizar por el perfil de aluminio), esto tanbién sirve para que al deslizarse por el perfil de aluminio sirva de guía para el movimiento del eje Y y no tengamos que poner los soportes, la varillas y una pieza que sirvan de guía lineal.
 
+![diseñoejey](assets/img/CNC/basemotorarribadiseño.png)
+
 ![basemotory](assets/img/CNC/basemotroarriba.jpeg)
 
 - Para acabar con las piezas para los motores también esta la pieza que hicimos para que el motor se moviera a lo largo del perfil y que sirviera para el eje Z, es decir, que se pueda mover la pieza del porta-lápiz, este motor tendrá el engrane para el sistema piñón-cremallera.
 
-![diseñoejez](assets/img/CNC/estruicturaejezdiseño.png
+![diseñoejez](assets/img/CNC/estruicturaejezdiseño.png)
 
 ![motorejez](assets/img/CNC/estructuraejez.jpeg)
 
@@ -113,6 +119,8 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 ![engrane](assets/img/CNC/engrane.jpeg)
 
 - Otra pieza importante es el porta-lápiz que en la parte posterior cuenta con el sistema de cremallera para que pase el engrane, y tmabién cuenta con el espacio para poner el lápiz.
+
+![baseelectronica](assets/img/CNC/diseñoporta.png)
 
 ![portalapiz](assets/img/CNC/portalapizenfrente.jpeg)
 
@@ -124,7 +132,39 @@ En este apartado se vera el proceso para que seguimos para armar nuestro proyect
 
 ![basechumaceraarriba](assets/img/CNC/basechumaceraarriba.jpeg)
 
+## Código
+
+```yml
+(Primer programa - cuadrado 20x20 mm)
+(Origen en esquina inferior izquierda del cuadrado)
+
+G21          (usar milímetros)
+G90          (modo absoluto)
+G0 X5        (levantar Z a altura segura)
+G0 X0 Y0     (ir rápido al origen del cuadrado)
+G1 Z0 F100   (bajar Z a la superficie a 100 mm/min)
+G1 Z20 X0 F200 (trazar lado inferior: 20 mm en X)
+G1 Z20 X20   (trazar lado derecho)
+G1 Z0 X20    (trazar lado superior)
+G1 Z0 X0     (trazar lado izquierdo y volver al origen)
+G0 X5        (levantar Z)
+G0 Z0 X0     (volver al origen, opcional)
+M30          (fin del programa)
+```
+
 
 ## Galería
 
 ![fotogeneralcnc2](assets/img/CNC/fotogeneralcnc2.jpeg)
+
+![galeriacnc1](assets/img/CNC/galeriacnc1.jpeg)
+
+![galeriacnc2](assets/img/CNC/galeriacnc2.jpeg)
+
+![galeriacnc3](assets/img/CNC/galeriacnc3.jpeg)
+
+![galeriacnc4](assets/img/CNC/galeriacnc4.jpeg)
+
+<iframe width="560" height="315" src="https://youtu.be/kUoAgNTmVlw?si=ShU-okqVOVsfwM17" title="Video CNC dibujando cuadrado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
+

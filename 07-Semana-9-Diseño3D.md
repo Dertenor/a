@@ -10,7 +10,17 @@ En esta semana vimos el diseño de piezas en 3D. Aunque en Solid Works se puede 
 
 Para esta clase debemos imprimir 3 piezas, una que va a ser diseñada por nosotros en Solid Works, esta debe de contener mínimo una pieza móvil o que se pueda mover en general. Para que veamos la diferencia entre diferentes impresoras 3D esta pieza la debemos de imprimir en dos impresoras diferentes, de preferencia que tengan el amyor tiempo posible de diferencia que se crearon. 
 
-En mi caso utilicé una Bambú X1-Carbon de hace aproximadamente un año que la compraron y dos desde que se creo ese modelo, por otro lado para la impresora vieja utlicé una Creality K2. Por último la tercera pieza solo tenía que ser una diseñada por IA. Dejo las fotos del trabajo y mis conclusiones. 
+En mi caso la pieza uqe diseñé yo (con mucha ayuda de Huber, gracias) fue una especie de rodamiento que contiene esferas en su interior capaces de moverse adentro de una especie de "dona" las cuales se empujan entre sí y de esa manera giran todas. A continuación fotos de los croquis:
+
+![croquis1rodamiento](assets/img/diseño3d/croquis1.png)
+
+![croquis2rodamiento](assets/img/diseño3d/croquis2.png)
+
+![croquis3rodamiento](assets/img/diseño3d/croquis3.png)
+
+![resfinaldiseño3d](assets/img/diseño3d/generaltrabajo3d.png)
+
+En mi caso utilicé una Bambú X1-Carbon de hace aproximadamente un año que la compraron y dos desde que se creo ese modelo, por otro lado para la impresora vieja utlicé una Creality K2. Por último la tercera pieza solo tenía que ser una diseñada por IA. Dejo las fotos del trabajo y mis conclusiones.
 
 - **1° Pieza**: La primera que fue en la Carbon X1 la verdad me impresionó, creo que tardó media hora más que la Creality pero la diferecia fue notable. La calidad de impresión y el detalle fueron altamente superiores. Tras quitar los soportes con cuidado funcionó y las bolitas se movieron.
 

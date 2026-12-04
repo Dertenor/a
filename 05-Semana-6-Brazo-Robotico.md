@@ -123,3 +123,6 @@ Finalmente aqui estan algunas fotos del armado final de la garra.
 ![pinzafoto](assets/img/brazo/pinzafoto.jpeg)
 
 ![fotogarracompleta](assets/img/brazo/fotogarracompleta.jpeg)
+
+<iframe width="560" height="315" src="https://youtu.be/gAxGH8DShgo?si=CBIsFpLMVqqkGhew" title="Video CNC dibujando cuadrado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>

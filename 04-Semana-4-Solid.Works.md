@@ -40,6 +40,8 @@ Una vez que que tengas todas las medidas tenemos que obstruir la pieza, para est
 
 A continuación tocará el paso de ir a cortarla en mdf con la cortadora láser. En el taller de cohetes que se encuentra en el anexo F, en la planta bajo, junto a las escaleras negras en forma de caracol que estan en el lado del estacionamiento. Vas a ir a la parte de la impresoras, ahí verás algo parecido a una impresora blanca, esa es la cortadora láser. 
 
+![cortadora](assets/img/cubo/cortadorala.png)
+
 En ese mismo lugar estará una computadora, primero prende la computadora (la contraseña se encuentra en un post it) y también la cortadora láser, el interruptor está en lado de la immpresora pegado a la pared, muy a la derecha y abajo del cable de alimentación. Una vez ahí abre Fire Fox y en accesos rápidos estará el software para la cortadora láser. Una vez ahí dale a new design, selecciona tus archivos desde el buscador de  arhicvos. Con eso hecho ahora ya sea abriendo la tapa de la cortadora o por una ranura delgada pon en la cortadora el mdf para que corte, procura ponerlo de la forma más recta posible, si la computadora y la impresora se conectaron de manera correcta en el plano de trabajo de debería de aparecer eventualemnte una foto de como se ve la cámara interior ya con el mdf.
 
 Ahora en el software en un menú a la deracha de debría de aparecer tu pieza, abra un botón en forma de tres rayas horizontales, seleccionalo y te aparecera un menú, escrollea hasta abajo y dale a personalizar ajustes. Con eso apareceran dos barras de colores, uno de dira potencia y el otro te dirá velocidad, de preferencia consulta a alguien del taller para saber los ajustes, pero para mdf d 3mm podrías usar para asegurate, una potencia de "full power" y una velocidad de 125.
