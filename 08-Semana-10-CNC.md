@@ -10,6 +10,8 @@ nav_order: 9
 
 En este apartado se vera el proceso para que seguimos para armar nuestro proyecto final de PI que es la CNC.
 
+También pondré la presentación de nuestra propuesta pada CNC: [**Presentación**](assets/files/CNC/Propuesta_CNC_Ensamble.pdf)
+
 ## Estructura
 
 **Materiales Estructura:**
